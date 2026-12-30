@@ -17,3 +17,4 @@
 ## En Supabase (SQL Editor)
 1. Correr docs/datos/esquema.sql. La pantalla queda sin herramientas: es RLS sin reglas.
 2. Para mostrar que guarda, correr docs/datos/politicas_ensayo.sql (solo datos ficticios).
+
